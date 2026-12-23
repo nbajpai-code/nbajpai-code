@@ -1,123 +1,118 @@
-##     Hi there! 👋
-
-![Profile Views](https://komarev.com/ghpvc/?username=nbajpai-code&color=blueviolet&style=flat-square&label=Profile+Views)
-[![GitHub followers](https://img.shields.io/github/followers/nbajpai-code?label=Followers&style=social)](https://github.com/nbajpai-code?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/nbajpai-code?label=Stars&style=social)](https://github.com/nbajpai-code?tab=repositories)
-<!-- [![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nirajbajpai) -->
-
-## 📊 GitHub Stats
-
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nbajpai-code&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800)
+# Hi, I'm Niraj Bajpai 👋
 
-![GitHub Streak](https://streak-stats.demolab.com?user=nbajpai-code&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
+**AI/ML Systems · Agentic Security (SOC) · LLM Evaluation · Cloud & Network Automation**
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nbajpai-code&layout=compact&theme=tokyonight&hide_border=true)
+[![Profile Views](https://komarev.com/ghpvc/?username=nbajpai-code&color=7aa2f7&style=flat-square&label=Profile+Views)](https://github.com/nbajpai-code)
+[![GitHub Followers](https://img.shields.io/github/followers/nbajpai-code?label=Followers&style=flat-square&color=bb9af7&logo=github)](https://github.com/nbajpai-code?tab=followers)
+[![GitHub Stars](https://img.shields.io/github/stars/nbajpai-code?label=Total+Stars&style=flat-square&color=e0af68&logo=github)](https://github.com/nbajpai-code?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nirajbajpai)
 
 </div>
 
-## 🗂️ Repository Index
+---
 
-### 🌟 Featured Projects
+## 🚀 Flagship Projects
 
-🌟 🌟 🌟 🌟 🌟 Github Blog: https://github.blog/news-insights/
+| Project | Focus | Highlights |
+| :--- | :--- | :--- |
+| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Agentic AI · Cybersecurity | Multi-agent SOC reference architecture (Triage → Investigation → Response) built with **LangGraph & LangChain**, plus 8 automated threat-intel & CISO research trackers. |
+| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** | LLM Evals · AI Governance | Structured reference & comparison matrix covering Agentic AI evals (Promptfoo, DeepEval, RAGAS, TruLens), Classical ML observability, and Enterprise Model Risk Governance. |
+| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Knowledge Base · Automation | 3,635+ categorized tech repositories across 10 domains with GitHub Actions pipelines for daily arXiv paper tracking and IT certification deal alerts. |
+| **[tb](https://github.com/nbajpai-code/tb)** | LLM Benchmarking | Terminal-based evaluation tasks and specifications across 6 LLM reasoning, coding, retrieval, and long-context categories. |
+| **[network-lab-automation](https://github.com/nbajpai-code/network-lab-automation)** | NetOps · Observability | Automated network monitoring and observability lab stack. |
+| **[dbdops](https://github.com/nbajpai-code/dbdops)** | Database DevOps · IaC | Infrastructure-as-Code templates and automation patterns for Database DevOps workflows. |
 
-#### 🎮 Games & Interactive
-- **[games](https://github.com/nbajpai-code/games)** - Interactive HTML5 games collection
-  - Snake Game with modern graphics and progressive difficulty
+<!-- FEATURED_CARDS:START -->
+<div align="center">
 
-#### 📚 Research & Learning
-- **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** - Curated collection of starred repositories
-  - Automated arXiv daily paper crawler
-  - IT certification deals tracker
-  - Comprehensive tech resources across AI/ML, Security, Networking, and more
-  - [View Index](https://github.com/nbajpai-code/my-starred-repos/blob/master/STARRED-INDEX.md)
+[![agenticSOC](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=agenticSOC&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/agenticSOC)
+[![evalFrameworks](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=evalFrameworks&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/evalFrameworks)
 
-### 📁 All Repositories
+[![my-starred-repos](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=my-starred-repos&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/my-starred-repos)
+[![tb](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=tb&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/tb)
+
+[![network-lab-automation](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=network-lab-automation&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/network-lab-automation)
+[![dbdops](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=dbdops&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/dbdops)
+
+</div>
+<!-- FEATURED_CARDS:END -->
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=linearalgebra&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/linearalgebra)
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=deeplearning&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/deeplearning)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nbajpai-code&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nbajpai-code&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=rl&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/rl)
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=my-starred-repos&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/my-starred-repos)
+<br />
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=tb&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/tb)
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=nbajpai-code&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/nbajpai-code)
+<img src="https://streak-stats.demolab.com?user=nbajpai-code&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 
 </div>
 
-## 🔥 Activity Graph
+---
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=nbajpai-code&theme=tokyo-night&hide_border=true)](https://github.com/nbajpai-code)
+## ⚡ Recently Active Repositories
 
-## 🎯 Areas of Interest
+<!-- RECENT_REPOS:START -->
+| Repository | Description | Language | Stars | Updated |
+| :--- | :--- | :---: | :---: | :---: |
+| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent SOC reference architecture using LangGraph & LangChain + automated security intel | Python | 0 | 2026-12-23 |
+| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation guides | Python | 0 | 2026-12-23 |
+| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repos with automated arXiv & IT cert pipelines | Shell | 1 | 2026-12-22 |
+| **[mf](https://github.com/nbajpai-code/mf)** | Mental Food — curated technical learning & research notes | Python | 0 | 2026-12-21 |
+| **[pai](https://github.com/nbajpai-code/pai)** | Physical AI research, robotics foundation models, and references | Python | 0 | 2026-12-17 |
+<!-- RECENT_REPOS:END -->
+
+---
+
+## 🎯 Focus Areas
 
 ```javascript
 const niraj = {
-    interests: [
-        "Artificial Intelligence & Machine Learning",
-        "Large Language Models (LLMs)",
-        "MLOps & AIOps",
-        "Cybersecurity & DevSecOps",
-        "Networking & Observability",
-        "Systems Programming",
-        "IT Certifications",
-        "Research Papers (arXiv)",
-        "Prompt Engineering"
+    coreFocus: [
+        "Agentic AI Architectures (LangGraph, Multi-Agent Systems)",
+        "AI Security & Agentic SOC Automation",
+        "LLM Evaluation & Enterprise AI Governance",
+        "MLOps, Observability & Cloud Infrastructure",
+        "Networking, Telemetry & Systems Automation"
     ],
-    currentlyLearning: [
-        "Advanced AI/ML techniques",
-        "Microsoft Fabric Analytics (DP-600)",
-        "Cloud architecture & automation"
+    currentlyBuilding: [
+        "agenticSOC — Autonomous Triage, Investigation & Response Workflows",
+        "evalFrameworks — Production Evaluation Playbooks for Agentic & Classical ML",
+        "Automated arXiv Paper & Security Intelligence Pipelines"
     ],
-    automations: [
-        "Daily arXiv paper crawler",
-        "GitHub repository curation",
-        "IT certification deals tracker"
+    openTo: [
+        "Open-source collaborations on AI Security & LLM Evals",
+        "Pull request reviews & architecture discussions"
     ]
 };
 ```
 
-## 📈 Contribution Stats
+---
 
-![GitHub Activity](https://github-readme-stats.vercel.app/api?username=nbajpai-code&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
+## 🔗 Quick Links & Resources
 
-## 🔗 Quick Links
-
-- 📚 [Curated Repository Index](https://github.com/nbajpai-code/my-starred-repos/blob/master/STARRED-INDEX.md)
-- 📰 [Latest IT Certification Deals](https://github.com/nbajpai-code/my-starred-repos/blob/master/LATEST-IT-CERTS-DEALS.md)
-- 🎓 [arXiv Daily Papers](https://github.com/nbajpai-code/my-starred-repos)
-- 🎮 [Play Snake Game](https://nbajpai-code.github.io/games/snake.html)
-
-## 🤝 Connect & Collaborate
-
-Interested in AI/ML, research automation, or tech certifications? Feel free to explore my repositories and reach out!
-
-### 🔗 Quick Share Links
-
-Use these short URLs to quickly share my GitHub profile and projects:
-
-| Resource | Short URL | QR Code |
-|----------|-----------|---------|
-| **GitHub Profile** | [tinyurl.com/25329c8g](https://tinyurl.com/25329c8g) | ![QR](https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://tinyurl.com/25329c8g) |
-| **Starred Repos** | [tinyurl.com/2dqnu7pr](https://tinyurl.com/2dqnu7pr) | ![QR](https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://tinyurl.com/2dqnu7pr) |
-| **Games** | [tinyurl.com/2a3xb6oy](https://tinyurl.com/2a3xb6oy) | ![QR](https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://tinyurl.com/2a3xb6oy) |
-| **Snake Game** | [tinyurl.com/27wzhchg](https://tinyurl.com/27wzhchg) | ![QR](https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://tinyurl.com/27wzhchg) |
+- 🛡️ **[Agentic SOC Architecture & Threat Intel](https://github.com/nbajpai-code/agenticSOC)**
+- 📏 **[AI & Agentic Evaluation Frameworks Guide](https://github.com/nbajpai-code/evalFrameworks/blob/main/AGENTIC_AND_CLASSICAL_ML_EVALS.md)**
+- 📚 **[Curated 3,635+ Tech Repository Index](https://github.com/nbajpai-code/my-starred-repos/blob/master/STARRED-INDEX.md)**
+- 🎓 **[Daily arXiv Paper Tracker](https://github.com/nbajpai-code/my-starred-repos)**
+- 📰 **[Latest IT Certification Deals](https://github.com/nbajpai-code/my-starred-repos/blob/master/LATEST-IT-CERTS-DEALS.md)**
 
 ---
 
 <div align="center">
 
-[![Visitors](https://api.visitorbadge.io/api/visitors?path=nbajpai-code.nbajpai-code&label=Profile%20Views&labelColor=%23697689&countColor=%23263759&style=flat)](https://visitorbadge.io/status?path=nbajpai-code.nbajpai-code)
-![Last Commit](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Updated&style=flat-square&color=blueviolet)
+![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
+<!-- LAST_UPDATED:START -->
+*Last auto-updated: 2026-12-23 UTC*
+<!-- LAST_UPDATED:END -->
 
-*Last auto-updated: 2026-12-23 03:45:49 UTC*
-
-**Thank you for visiting!** 🚀
+*If any of these projects help your work, a ⭐ or PR is always appreciated!*
 
 </div>
-

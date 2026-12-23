@@ -1,172 +1,172 @@
 #!/usr/bin/env python3
 """
-Auto-update profile README.md with dynamic repository information.
-Fetches repository data from GitHub API and updates the README.
+Auto-update profile README.md safely without clobbering curated sections.
+
+Updates three explicit marker blocks:
+  - <!-- FEATURED_CARDS:START --> ... <!-- FEATURED_CARDS:END -->
+  - <!-- RECENT_REPOS:START -->   ... <!-- RECENT_REPOS:END -->
+  - <!-- LAST_UPDATED:START -->   ... <!-- LAST_UPDATED:END -->
 """
 
+from __future__ import annotations
+
+from datetime import datetime, timezone
 import os
 import re
 import requests
-from datetime import datetime
+
+USERNAME = "nbajpai-code"
+
+# Curated flagship repositories (order preserved in the 2x3 pin grid)
+FEATURED_REPOS = [
+    "agenticSOC",
+    "evalFrameworks",
+    "my-starred-repos",
+    "tb",
+    "network-lab-automation",
+    "dbdops",
+]
+
+# Repos to exclude from the "Recently Active" public showcase table
+EXCLUDED_FROM_RECENT = {
+    USERNAME,
+    "rug_cleaning",
+    "sg",
+    "pt",
+    "si",
+    "ss",
+    "lf",
+    "ho",
+    "sl",
+    "td",
+    "ts",
+    "interesting",
+    "walmart",
+    "vc",
+    "ma",
+    "bm",
+    "tc",
+    "content",
+    "edu",
+    "jobs",
+    "books",
+    "br",
+    "tn",
+    "r",
+    "caco-f",
+}
 
 
-def fetch_repositories(username, token=None):
-    """Fetch all public repositories for the user."""
-    headers = {}
+def fetch_repositories(username: str, token: str | None = None) -> list[dict]:
+    """Fetch all public non-fork, non-archived repositories for the user."""
+    headers = {"Accept": "application/vnd.github+json"}
     if token:
-        headers['Authorization'] = f'token {token}'
-    
-    repos = []
+        headers["Authorization"] = f"Bearer {token}"
+
+    repos: list[dict] = []
     page = 1
-    
+
     while True:
-        url = f'https://api.github.com/users/{username}/repos?page={page}&per_page=100&sort=updated'
-        response = requests.get(url, headers=headers)
-        
+        url = (
+            f"https://api.github.com/users/{username}/repos"
+            f"?page={page}&per_page=100&sort=pushed&type=owner"
+        )
+        response = requests.get(url, headers=headers, timeout=30)
         if response.status_code != 200:
-            print(f"Error fetching repositories: {response.status_code}")
-            break
-        
+            raise RuntimeError(
+                f"GitHub API error {response.status_code}: {response.text[:200]}"
+            )
+
         page_repos = response.json()
         if not page_repos:
             break
-        
+
         repos.extend(page_repos)
         page += 1
-    
-    return repos
+
+    return [r for r in repos if not r.get("fork") and not r.get("archived")]
 
 
-def categorize_repositories(repos):
-    """Categorize repositories into featured and all repos."""
-    # Filter out forks and archived repos for featured
-    featured = []
-    all_repos = []
-    
-    # Define featured repos (you can customize this)
-    featured_names = ['my-starred-repos', 'games', 'tb']
-    
-    for repo in repos:
-        if not repo['fork']:
-            all_repos.append(repo)
-            if repo['name'] in featured_names:
-                featured.append(repo)
-    
-    # Sort by stars and updated date
-    featured.sort(key=lambda x: (x['stargazers_count'], x['updated_at']), reverse=True)
-    all_repos.sort(key=lambda x: x['updated_at'], reverse=True)
-    
-    return featured, all_repos
+def build_featured_cards(repos_by_name: dict[str, dict]) -> str:
+    """Render the curated 2-column grid of github-readme-stats pin cards."""
+    selected = [name for name in FEATURED_REPOS if name in repos_by_name]
+    if not selected:
+        selected = list(repos_by_name.keys())[:6]
 
+    cards = [
+        f"[![{name}](https://github-readme-stats.vercel.app/api/pin/"
+        f"?username={USERNAME}&repo={name}&theme=tokyonight&hide_border=true)]"
+        f"(https://github.com/{USERNAME}/{name})"
+        for name in selected
+    ]
 
-def generate_repo_cards(repos, max_cards=6):
-    """Generate repository cards for the README."""
-    cards = []
-    for repo in repos[:max_cards]:
-        card = f"[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo={repo['name']}&theme=tokyonight&hide_border=true)](https://github.com/nbajpai-code/{repo['name']})"
-        cards.append(card)
-    
-    # Arrange in rows of 2
-    result = []
+    rows = []
     for i in range(0, len(cards), 2):
-        if i + 1 < len(cards):
-            result.append(f"{cards[i]}\n{cards[i+1]}")
-        else:
-            result.append(cards[i])
-    
-    return "\n\n".join(result)
+        rows.append("\n".join(cards[i : i + 2]))
+
+    return '<div align="center">\n\n' + "\n\n".join(rows) + "\n\n</div>"
 
 
-def generate_repo_list(repos):
-    """Generate a list of all repositories with descriptions."""
-    lines = []
-    
-    # Group by primary language
-    by_language = {}
-    for repo in repos:
-        lang = repo.get('language') or 'Other'
-        if lang not in by_language:
-            by_language[lang] = []
-        by_language[lang].append(repo)
-    
-    # Sort languages by repo count
-    sorted_languages = sorted(by_language.items(), key=lambda x: len(x[1]), reverse=True)
-    
-    for lang, lang_repos in sorted_languages[:5]:  # Top 5 languages
-        lines.append(f"\n#### {lang}")
-        for repo in lang_repos[:3]:  # Top 3 repos per language
-            desc = repo.get('description', 'No description')
-            stars = repo['stargazers_count']
-            star_badge = f"⭐ {stars}" if stars > 0 else ""
-            lines.append(f"- **[{repo['name']}](https://github.com/nbajpai-code/{repo['name']})** {star_badge}")
-            if desc and desc != 'No description':
-                lines.append(f"  - {desc}")
-    
+def build_recent_table(repos: list[dict], limit: int = 5) -> str:
+    """Render a compact Markdown table of recently active technical repos."""
+    candidates = [
+        r
+        for r in repos
+        if r["name"] not in EXCLUDED_FROM_RECENT and (r.get("description") or r["name"] in FEATURED_REPOS)
+    ]
+    candidates.sort(key=lambda r: r.get("pushed_at") or r.get("updated_at") or "", reverse=True)
+
+    lines = [
+        "| Repository | Description | Language | Stars | Updated |",
+        "| :--- | :--- | :---: | :---: | :---: |",
+    ]
+    for repo in candidates[:limit]:
+        name = repo["name"]
+        desc = (repo.get("description") or "Technical repository").replace("|", "\\|").strip()
+        if len(desc) > 95:
+            desc = desc[:92].rstrip() + "..."
+        lang = repo.get("language") or "Docs"
+        stars = repo.get("stargazers_count", 0)
+        updated = (repo.get("pushed_at") or repo.get("updated_at") or "")[:10]
+        lines.append(
+            f"| **[{name}](https://github.com/{USERNAME}/{name})** | {desc} | {lang} | {stars} | {updated} |"
+        )
+
     return "\n".join(lines)
 
 
-def update_readme():
-    """Update the README.md file with current repository data."""
-    
-    username = 'nbajpai-code'
-    token = os.environ.get('GITHUB_TOKEN')
-    
-    print(f"Fetching repositories for {username}...")
-    repos = fetch_repositories(username, token)
-    print(f"Found {len(repos)} repositories")
-    
-    featured, all_repos = categorize_repositories(repos)
-    print(f"Featured: {len(featured)}, All: {len(all_repos)}")
-    
-    # Generate dynamic content
-    repo_cards = generate_repo_cards(all_repos, max_cards=6)
-    repo_list = generate_repo_list(all_repos)
-    timestamp = datetime.utcnow().strftime('%Y-%m-%d %H:%M:%S UTC')
-    
-    # Read current README
-    with open('README.md', 'r', encoding='utf-8') as f:
+def replace_section(content: str, marker: str, replacement: str) -> str:
+    """Replace content between <!-- MARKER:START --> and <!-- MARKER:END -->."""
+    pattern = rf"(<!-- {marker}:START -->\n)(.*?)(\n<!-- {marker}:END -->)"
+    if not re.search(pattern, content, flags=re.DOTALL):
+        raise ValueError(f"Marker block '{marker}' not found in README.md")
+    return re.sub(
+        pattern,
+        lambda m: f"{m.group(1)}{replacement}{m.group(3)}",
+        content,
+        flags=re.DOTALL,
+    )
+
+
+def update_readme(readme_path: str = "README.md") -> None:
+    token = os.environ.get("GITHUB_TOKEN")
+    repos = fetch_repositories(USERNAME, token)
+    repos_by_name = {r["name"]: r for r in repos}
+
+    with open(readme_path, "r", encoding="utf-8") as f:
         readme = f.read()
-    
-    # Update repository cards section
-    # Find the "All Repositories" section and update the cards
-    cards_pattern = r'(### 📁 All Repositories\n\n<div align="center">\n\n)(.*?)(\n\n</div>)'
-    if re.search(cards_pattern, readme, re.DOTALL):
-        readme = re.sub(
-            cards_pattern,
-            f'\\1{repo_cards}\\3',
-            readme,
-            flags=re.DOTALL
-        )
-        print("✅ Updated repository cards")
-    
-    # Update last commit badge timestamp
-    # First, remove all existing timestamp lines to prevent duplicates
-    readme = re.sub(r'\*Last auto-updated:.*?\*\n\n', '', readme)
-    
-    # Now add the new timestamp before "Thank you for visiting!"
-    footer_pattern = r'(\*\*Thank you for visiting!\*\* 🚀)'
-    footer_replacement = f'*Last auto-updated: {timestamp}*\n\n\\1'
-    
-    if re.search(footer_pattern, readme):
-        readme = re.sub(footer_pattern, footer_replacement, readme)
-        print("✅ Updated timestamp")
-    else:
-        # Add timestamp before closing div
-        readme = readme.replace(
-            '**Thank you for visiting!** 🚀',
-            f'*Last auto-updated: {timestamp}*\n\n**Thank you for visiting!** 🚀'
-        )
-        print("✅ Added timestamp")
-    
-    # Write updated README
-    with open('README.md', 'w', encoding='utf-8') as f:
+
+    timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+    readme = replace_section(readme, "FEATURED_CARDS", build_featured_cards(repos_by_name))
+    readme = replace_section(readme, "RECENT_REPOS", build_recent_table(repos, limit=5))
+    readme = replace_section(readme, "LAST_UPDATED", f"*Last auto-updated: {timestamp}*")
+
+    with open(readme_path, "w", encoding="utf-8") as f:
         f.write(readme)
-    
-    print(f"\n✅ README.md updated successfully!")
-    print(f"   - Total repositories: {len(repos)}")
-    print(f"   - Featured repositories: {len(featured)}")
-    print(f"   - Timestamp: {timestamp}")
+
+    print(f"Updated {readme_path} ({len(repos)} active public repos) at {timestamp}")
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     update_readme()
