@@ -61,11 +61,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
-| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent SOC reference architecture using LangGraph & LangChain + automated security intel | Python | 0 | 2026-12-23 |
-| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation guides | Python | 0 | 2026-12-23 |
-| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repos with automated arXiv & IT cert pipelines | Shell | 1 | 2026-12-22 |
-| **[mf](https://github.com/nbajpai-code/mf)** | Mental Food — curated technical learning & research notes | Python | 0 | 2026-12-21 |
-| **[pai](https://github.com/nbajpai-code/pai)** | Physical AI research, robotics foundation models, and references | Python | 0 | 2026-12-17 |
+| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 3 | 2026-12-23 |
+| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 2 | 2026-12-23 |
+| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** | Curated guide & comparison matrix for Agentic AI, LLM, and Classical ML evaluation framework... | Docs | 3 | 2026-12-23 |
+| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-23 |
+| **[mf](https://github.com/nbajpai-code/mf)** | Mental Food — curated technical learning, research digests, and engineering notes | Python | 0 | 2026-12-21 |
 <!-- RECENT_REPOS:END -->
 
 ---
@@ -110,7 +110,7 @@ const niraj = {
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-23 UTC*
+*Last auto-updated: 2026-12-24 03:49 UTC*
 <!-- LAST_UPDATED:END -->
 
 *If any of these projects help your work, a ⭐ or PR is always appreciated!*
