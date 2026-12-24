@@ -45,7 +45,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nbajpai-code&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nbajpai-code&show_icons=true&show=reviews&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="GitHub Stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nbajpai-code&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br />
@@ -53,6 +53,23 @@
 <img src="https://streak-stats.demolab.com?user=nbajpai-code&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 
 </div>
+
+### 🏆 Quest to `A+` Tracker
+
+<!-- QUEST_TO_A_PLUS:START -->
+**Current Rank: `B`** (`38.9%` score · Top `61.1%`) · Next milestone: **`B+`** (`+11.1%` to go)
+
+`[█████████░░░░░░░░░░░]` **44.5%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+
+| Metric | Weight | Current | A+ Target | Score Contribution | Status |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| ⭐ Stars | 33.3% | `24` | `130` | `10.81% / 33.33%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `21` | `200` | `6.31% / 25.00%` | 🎯 Focus Area |
+| 💻 Commits (1yr) | 16.7% | `416` | `1,200` | `11.41% / 16.67%` | 🎯 Focus Area |
+| 👀 PR Reviews | 8.3% | `0` | `15` | `0.00% / 8.33%` | 🎯 Focus Area |
+| 🐛 Issues | 8.3% | `12` | `100` | `2.36% / 8.33%` | 🎯 Focus Area |
+| 👥 Followers | 8.3% | `286` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
+<!-- QUEST_TO_A_PLUS:END -->
 
 ---
 
