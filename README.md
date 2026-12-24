@@ -57,17 +57,17 @@
 ### 🏆 Quest to `A+` Tracker
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `B+`** (`57.7%` score · Top `42.3%`) · Next milestone: **`A-`** (`+4.8%` to go)
+**Current Rank: `A-`** (`63.5%` score · Top `36.5%`) · Next milestone: **`A`** (`+11.5%` to go)
 
-`[█████████████░░░░░░░]` **66.0%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[███████████████░░░░░]` **72.5%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `24` | `130` | `10.81% / 33.33%` | 🎯 Focus Area |
-| 🔀 Pull Requests | 25.0% | `57` | `200` | `13.66% / 25.00%` | 🎯 Focus Area |
-| 💻 Commits (1yr) | 16.7% | `440` | `1,200` | `11.75% / 16.67%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `85` | `200` | `17.31% / 25.00%` | 🎯 Focus Area |
+| 💻 Commits (1yr) | 16.7% | `468` | `1,200` | `12.11% / 16.67%` | 🎯 Focus Area |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
-| 🐛 Issues | 8.3% | `35` | `100` | `5.18% / 8.33%` | 🎯 Focus Area |
+| 🐛 Issues | 8.3% | `63` | `100` | `6.88% / 8.33%` | 🟡 In Progress |
 | 👥 Followers | 8.3% | `286` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
 <!-- QUEST_TO_A_PLUS:END -->
 
@@ -78,11 +78,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
-| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 3 | 2026-12-24 |
-| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-24 |
-| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** | Curated guide & comparison matrix for Agentic AI, LLM, and Classical ML evaluation framework... | Python | 3 | 2026-12-24 |
-| **[mf](https://github.com/nbajpai-code/mf)** | Mental Food — curated technical learning, research digests, and engineering notes | Python | 0 | 2026-12-24 |
-| **[network-lab-automation](https://github.com/nbajpai-code/network-lab-automation)** | Automated network monitoring, telemetry, and observability lab stack | Shell | 1 | 2026-12-24 |
+| **[6gm](https://github.com/nbajpai-code/6gm)** | 6G monetization, telecom economics, and next-gen wireless business analysis tools | JavaScript | 1 | 2026-12-24 |
+| **[q](https://github.com/nbajpai-code/q)** | Quantum computing experiments, algorithms, and Python research notebooks | Python | 1 | 2026-12-24 |
+| **[aid](https://github.com/nbajpai-code/aid)** | AI developer tooling, SDK experiments, and agent application starters in Python | Python | 0 | 2026-12-24 |
+| **[kafka](https://github.com/nbajpai-code/kafka)** | Apache Kafka event-streaming patterns, producers/consumers, and Python examples | Python | 0 | 2026-12-24 |
+| **[sd](https://github.com/nbajpai-code/sd)** | Distributed system design patterns, scalability architectures, and interactive diagrams | JavaScript | 0 | 2026-12-24 |
 <!-- RECENT_REPOS:END -->
 
 ---
@@ -127,7 +127,7 @@ const niraj = {
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-24 21:38 UTC*
+*Last auto-updated: 2026-12-24 22:22 UTC*
 <!-- LAST_UPDATED:END -->
 
 *If any of these projects help your work, a ⭐ or PR is always appreciated!*
