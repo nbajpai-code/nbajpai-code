@@ -57,17 +57,17 @@
 ### 🏆 Quest to `A+` Tracker
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `A-`** (`63.5%` score · Top `36.5%`) · Next milestone: **`A`** (`+11.5%` to go)
+**Current Rank: `A-`** (`64.1%` score · Top `35.9%`) · Next milestone: **`A`** (`+10.9%` to go)
 
-`[███████████████░░░░░]` **72.5%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[███████████████░░░░░]` **73.2%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `24` | `130` | `10.81% / 33.33%` | 🎯 Focus Area |
-| 🔀 Pull Requests | 25.0% | `85` | `200` | `17.31% / 25.00%` | 🎯 Focus Area |
-| 💻 Commits (1yr) | 16.7% | `468` | `1,200` | `12.11% / 16.67%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `89` | `200` | `17.72% / 25.00%` | 🎯 Focus Area |
+| 💻 Commits (1yr) | 16.7% | `472` | `1,200` | `12.16% / 16.67%` | 🎯 Focus Area |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
-| 🐛 Issues | 8.3% | `63` | `100` | `6.88% / 8.33%` | 🟡 In Progress |
+| 🐛 Issues | 8.3% | `67` | `100` | `7.03% / 8.33%` | 🟡 In Progress |
 | 👥 Followers | 8.3% | `286` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
 <!-- QUEST_TO_A_PLUS:END -->
 
@@ -78,11 +78,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
-| **[6gm](https://github.com/nbajpai-code/6gm)** | 6G monetization, telecom economics, and next-gen wireless business analysis tools | JavaScript | 1 | 2026-12-24 |
-| **[q](https://github.com/nbajpai-code/q)** | Quantum computing experiments, algorithms, and Python research notebooks | Python | 1 | 2026-12-24 |
+| **[6g](https://github.com/nbajpai-code/6g)** | 6G Open RAN (O-RAN Alliance WG1-WG11 / 3GPP Rel-19/20 / AI-RAN) OSS Reference Stack — SMO, N... | Python | 0 | 2026-12-24 |
 | **[aid](https://github.com/nbajpai-code/aid)** | AI developer tooling, SDK experiments, and agent application starters in Python | Python | 0 | 2026-12-24 |
 | **[kafka](https://github.com/nbajpai-code/kafka)** | Apache Kafka event-streaming patterns, producers/consumers, and Python examples | Python | 0 | 2026-12-24 |
 | **[sd](https://github.com/nbajpai-code/sd)** | Distributed system design patterns, scalability architectures, and interactive diagrams | JavaScript | 0 | 2026-12-24 |
+| **[apit](https://github.com/nbajpai-code/apit)** | API testing, exploration, and developer tooling collection | HTML | 1 | 2026-12-24 |
 <!-- RECENT_REPOS:END -->
 
 ---
@@ -127,7 +127,7 @@ const niraj = {
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-24 22:22 UTC*
+*Last auto-updated: 2026-12-24 22:56 UTC*
 <!-- LAST_UPDATED:END -->
 
 *If any of these projects help your work, a ⭐ or PR is always appreciated!*
