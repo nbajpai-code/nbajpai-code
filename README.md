@@ -17,12 +17,12 @@
 
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
-| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Agentic AI · Cybersecurity | Multi-agent SOC reference architecture (Triage → Investigation → Response) built with **LangGraph & LangChain**, plus 8 automated threat-intel & CISO research trackers. |
-| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** | LLM Evals · AI Governance | Structured reference & comparison matrix covering Agentic AI evals (Promptfoo, DeepEval, RAGAS, TruLens), Classical ML observability, and Enterprise Model Risk Governance. |
+| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/agenticSOC?style=flat-square&color=blue)](https://github.com/nbajpai-code/agenticSOC/releases) | Agentic AI · Cybersecurity | MIT-licensed Glass-Box Agentic SOC (`v3.1`): OCSF correlation, Policy-as-Code + OWASP ASI01 guard, MCP bus, STIX/SARIF export, Threat Hunter, Merkle custody, 100-alert adversarial benchmark & Docker cyber-range. |
+| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/evalFrameworks?style=flat-square&color=blue)](https://github.com/nbajpai-code/evalFrameworks/releases) | LLM Evals · AI Governance | Structured reference & comparison matrix (`v1.1`): Promptfoo, DeepEval, RAGAS, Inspect AI, Phoenix, Langfuse, zero-API-key offline CI harness with bootstrap CI/McNemar stats & OWASP ASI01 red-team suite. |
 | **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Knowledge Base · Automation | 3,635+ categorized tech repositories across 10 domains with GitHub Actions pipelines for daily arXiv paper tracking and IT certification deal alerts. |
-| **[tb](https://github.com/nbajpai-code/tb)** | LLM Benchmarking | Terminal-based evaluation tasks and specifications across 6 LLM reasoning, coding, retrieval, and long-context categories. |
-| **[network-lab-automation](https://github.com/nbajpai-code/network-lab-automation)** | NetOps · Observability | Automated network monitoring and observability lab stack. |
-| **[dbdops](https://github.com/nbajpai-code/dbdops)** | Database DevOps · IaC | Infrastructure-as-Code templates and automation patterns for Database DevOps workflows. |
+| **[tb](https://github.com/nbajpai-code/tb)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/tb?style=flat-square&color=blue)](https://github.com/nbajpai-code/tb/releases) | LLM Benchmarking | Terminal-based evaluation suite (`v1.1`): 19 structured tasks across 7 categories (including Agentic Security & Tool-Use) with JSONL, Promptfoo, DeepEval & Inspect AI exporters. |
+| **[network-lab-automation](https://github.com/nbajpai-code/network-lab-automation)** | NetOps · Observability | Automated network monitoring and observability lab stack (Grafana, Kibana, Logstash, n8n) with CI dashboard validation. |
+| **[dbdops](https://github.com/nbajpai-code/dbdops)** | Database DevOps · IaC | Infrastructure-as-Code templates and automation patterns for Database DevOps (Terraform, Ansible, Flyway, Liquibase, dbt). |
 
 <!-- FEATURED_CARDS:START -->
 <div align="center">
