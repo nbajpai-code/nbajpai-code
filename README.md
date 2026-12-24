@@ -57,17 +57,17 @@
 ### 🏆 Quest to `A+` Tracker
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `B+`** (`52.1%` score · Top `47.9%`) · Next milestone: **`A-`** (`+10.4%` to go)
+**Current Rank: `B+`** (`52.8%` score · Top `47.2%`) · Next milestone: **`A-`** (`+9.7%` to go)
 
-`[████████████░░░░░░░░]` **59.5%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[████████████░░░░░░░░]` **60.3%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `24` | `130` | `10.81% / 33.33%` | 🎯 Focus Area |
-| 🔀 Pull Requests | 25.0% | `38` | `200` | `10.24% / 25.00%` | 🎯 Focus Area |
-| 💻 Commits (1yr) | 16.7% | `423` | `1,200` | `11.51% / 16.67%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `40` | `200` | `10.64% / 25.00%` | 🎯 Focus Area |
+| 💻 Commits (1yr) | 16.7% | `426` | `1,200` | `11.55% / 16.67%` | 🎯 Focus Area |
 | 👀 PR Reviews | 8.3% | `10` | `15` | `8.07% / 8.33%` | 🟡 In Progress |
-| 🐛 Issues | 8.3% | `19` | `100` | `3.41% / 8.33%` | 🎯 Focus Area |
+| 🐛 Issues | 8.3% | `21` | `100` | `3.68% / 8.33%` | 🎯 Focus Area |
 | 👥 Followers | 8.3% | `286` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
 <!-- QUEST_TO_A_PLUS:END -->
 
@@ -78,11 +78,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
+| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 3 | 2026-12-24 |
+| **[mf](https://github.com/nbajpai-code/mf)** | Mental Food — curated technical learning, research digests, and engineering notes | Python | 0 | 2026-12-24 |
 | **[network-lab-automation](https://github.com/nbajpai-code/network-lab-automation)** | Automated network monitoring, telemetry, and observability lab stack | Shell | 1 | 2026-12-24 |
 | **[dbdops](https://github.com/nbajpai-code/dbdops)** | Infrastructure-as-Code templates and automation patterns for Database DevOps workflows | HCL | 2 | 2026-12-24 |
 | **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-24 |
-| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 3 | 2026-12-24 |
-| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** | Curated guide & comparison matrix for Agentic AI, LLM, and Classical ML evaluation framework... | Python | 3 | 2026-12-24 |
 <!-- RECENT_REPOS:END -->
 
 ---
@@ -127,7 +127,7 @@ const niraj = {
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-24 19:02 UTC*
+*Last auto-updated: 2026-12-24 19:39 UTC*
 <!-- LAST_UPDATED:END -->
 
 *If any of these projects help your work, a ⭐ or PR is always appreciated!*
