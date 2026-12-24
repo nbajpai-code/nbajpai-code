@@ -57,17 +57,17 @@
 ### 🏆 Quest to `A+` Tracker
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `B+`** (`53.5%` score · Top `46.5%`) · Next milestone: **`A-`** (`+9.0%` to go)
+**Current Rank: `B+`** (`54.1%` score · Top `45.9%`) · Next milestone: **`A-`** (`+8.4%` to go)
 
-`[████████████░░░░░░░░]` **61.1%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[████████████░░░░░░░░]` **61.9%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `24` | `130` | `10.81% / 33.33%` | 🎯 Focus Area |
-| 🔀 Pull Requests | 25.0% | `42` | `200` | `11.03% / 25.00%` | 🎯 Focus Area |
-| 💻 Commits (1yr) | 16.7% | `428` | `1,200` | `11.58% / 16.67%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `44` | `200` | `11.42% / 25.00%` | 🎯 Focus Area |
+| 💻 Commits (1yr) | 16.7% | `430` | `1,200` | `11.61% / 16.67%` | 🎯 Focus Area |
 | 👀 PR Reviews | 8.3% | `10` | `15` | `8.07% / 8.33%` | 🟡 In Progress |
-| 🐛 Issues | 8.3% | `23` | `100` | `3.93% / 8.33%` | 🎯 Focus Area |
+| 🐛 Issues | 8.3% | `25` | `100` | `4.17% / 8.33%` | 🎯 Focus Area |
 | 👥 Followers | 8.3% | `286` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
 <!-- QUEST_TO_A_PLUS:END -->
 
@@ -127,7 +127,7 @@ const niraj = {
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-24 19:45 UTC*
+*Last auto-updated: 2026-12-24 19:57 UTC*
 <!-- LAST_UPDATED:END -->
 
 *If any of these projects help your work, a ⭐ or PR is always appreciated!*
