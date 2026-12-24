@@ -57,15 +57,15 @@
 ### 🏆 Quest to `A+` Tracker
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `B`** (`38.9%` score · Top `61.1%`) · Next milestone: **`B+`** (`+11.1%` to go)
+**Current Rank: `B`** (`39.5%` score · Top `60.5%`) · Next milestone: **`B+`** (`+10.5%` to go)
 
-`[█████████░░░░░░░░░░░]` **44.5%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[█████████░░░░░░░░░░░]` **45.1%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `24` | `130` | `10.81% / 33.33%` | 🎯 Focus Area |
-| 🔀 Pull Requests | 25.0% | `21` | `200` | `6.31% / 25.00%` | 🎯 Focus Area |
-| 💻 Commits (1yr) | 16.7% | `416` | `1,200` | `11.41% / 16.67%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `23` | `200` | `6.83% / 25.00%` | 🎯 Focus Area |
+| 💻 Commits (1yr) | 16.7% | `419` | `1,200` | `11.45% / 16.67%` | 🎯 Focus Area |
 | 👀 PR Reviews | 8.3% | `0` | `15` | `0.00% / 8.33%` | 🎯 Focus Area |
 | 🐛 Issues | 8.3% | `12` | `100` | `2.36% / 8.33%` | 🎯 Focus Area |
 | 👥 Followers | 8.3% | `286` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
@@ -78,11 +78,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
-| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 3 | 2026-12-23 |
-| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 2 | 2026-12-23 |
-| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** | Curated guide & comparison matrix for Agentic AI, LLM, and Classical ML evaluation framework... | Docs | 3 | 2026-12-23 |
-| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-23 |
-| **[mf](https://github.com/nbajpai-code/mf)** | Mental Food — curated technical learning, research digests, and engineering notes | Python | 0 | 2026-12-21 |
+| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 3 | 2026-12-24 |
+| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** | Curated guide & comparison matrix for Agentic AI, LLM, and Classical ML evaluation framework... | Python | 3 | 2026-12-24 |
+| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 3 | 2026-12-24 |
+| **[pai](https://github.com/nbajpai-code/pai)** | Physical AI research, embodied intelligence, and robotics foundation model references | Python | 0 | 2026-12-24 |
+| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-24 |
 <!-- RECENT_REPOS:END -->
 
 ---
@@ -127,7 +127,7 @@ const niraj = {
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-24 03:49 UTC*
+*Last auto-updated: 2026-12-24 17:37 UTC*
 <!-- LAST_UPDATED:END -->
 
 *If any of these projects help your work, a ⭐ or PR is always appreciated!*
