@@ -61,15 +61,15 @@
 ### 🏆 Quest to `A+` Tracker
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `A-`** (`67.4%` score · Top `32.6%`) · Next milestone: **`A`** (`+7.6%` to go)
+**Current Rank: `A-`** (`68.3%` score · Top `31.7%`) · Next milestone: **`A`** (`+6.7%` to go)
 
-`[███████████████░░░░░]` **77.0%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[████████████████░░░░]` **78.0%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `27` | `130` | `11.69% / 33.33%` | 🎯 Focus Area |
-| 🔀 Pull Requests | 25.0% | `112` | `200` | `19.71% / 25.00%` | 🟡 In Progress |
-| 💻 Commits (1yr) | 16.7% | `500` | `1,200` | `12.50% / 16.67%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `123` | `200` | `20.46% / 25.00%` | 🟡 In Progress |
+| 💻 Commits (1yr) | 16.7% | `511` | `1,200` | `12.63% / 16.67%` | 🎯 Focus Area |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
 | 🐛 Issues | 8.3% | `70` | `100` | `7.14% / 8.33%` | 🟡 In Progress |
 | 👥 Followers | 8.3% | `287` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
@@ -82,11 +82,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
+| **[q](https://github.com/nbajpai-code/q)** | Quantum computing experiments, algorithms, and Python research notebooks | Python | 1 | 2026-12-25 |
+| **[kafka](https://github.com/nbajpai-code/kafka)** | Apache Kafka event-streaming patterns, producers/consumers, and Python examples | Python | 0 | 2026-12-25 |
+| **[aig](https://github.com/nbajpai-code/aig)** | AI Governance frameworks, regulatory compliance checklists, and enterprise risk management r... | Python | 1 | 2026-12-25 |
 | **[network-lab-automation](https://github.com/nbajpai-code/network-lab-automation)** | Automated network monitoring, telemetry, and observability lab stack | Shell | 1 | 2026-12-25 |
 | **[dbdops](https://github.com/nbajpai-code/dbdops)** | Infrastructure-as-Code templates and automation patterns for Database DevOps workflows | HCL | 2 | 2026-12-25 |
-| **[6g](https://github.com/nbajpai-code/6g)** | 6G Open RAN (O-RAN Alliance WG1-WG11 / 3GPP Rel-19/20 / AI-RAN) OSS Reference Stack — SMO, N... | Python | 0 | 2026-12-25 |
-| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-25 |
-| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** | Curated guide & comparison matrix for Agentic AI, LLM, and Classical ML evaluation framework... | Python | 4 | 2026-12-25 |
 <!-- RECENT_REPOS:END -->
 
 ---
@@ -131,7 +131,7 @@ const niraj = {
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-25 19:23 UTC*
+*Last auto-updated: 2026-12-25 20:06 UTC*
 <!-- LAST_UPDATED:END -->
 
 *If any of these projects help your work, a ⭐ or PR is always appreciated!*
