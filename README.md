@@ -73,15 +73,15 @@
 ### 🏆 Quest to `A+` Tracker
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `A-`** (`69.8%` score · Top `30.2%`) · Next milestone: **`A`** (`+5.2%` to go)
+**Current Rank: `A-`** (`70.6%` score · Top `29.4%`) · Next milestone: **`A`** (`+4.4%` to go)
 
-`[████████████████░░░░]` **79.7%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[████████████████░░░░]` **80.7%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `27` | `130` | `11.69% / 33.33%` | 🎯 Focus Area |
-| 🔀 Pull Requests | 25.0% | `146` | `200` | `21.70% / 25.00%` | 🟡 In Progress |
-| 💻 Commits (1yr) | 16.7% | `534` | `1,200` | `12.87% / 16.67%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `162` | `200` | `22.35% / 25.00%` | 🟡 In Progress |
+| 💻 Commits (1yr) | 16.7% | `550` | `1,200` | `13.04% / 16.67%` | 🎯 Focus Area |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
 | 🐛 Issues | 8.3% | `70` | `100` | `7.14% / 8.33%` | 🟡 In Progress |
 | 👥 Followers | 8.3% | `287` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
@@ -94,11 +94,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
-| **[apit](https://github.com/nbajpai-code/apit)** | API testing, exploration, and developer tooling collection | HTML | 1 | 2026-12-25 |
-| **[6gm](https://github.com/nbajpai-code/6gm)** | 6G monetization, telecom economics, and next-gen wireless business analysis tools | JavaScript | 1 | 2026-12-25 |
-| **[aid](https://github.com/nbajpai-code/aid)** | AI developer tooling, SDK experiments, and agent application starters in Python | Python | 0 | 2026-12-25 |
-| **[taci](https://github.com/nbajpai-code/taci)** | Troubleshooting, Administration, Configuration & Installation (TACI) engineering runbooks | Python | 1 | 2026-12-25 |
-| **[sd](https://github.com/nbajpai-code/sd)** | Distributed system design patterns, scalability architectures, and interactive diagrams | JavaScript | 0 | 2026-12-25 |
+| **[rpa](https://github.com/nbajpai-code/rpa)** | robotics and process automation | Python | 0 | 2026-12-25 |
+| **[tpm](https://github.com/nbajpai-code/tpm)** | tech prog mgr | Python | 0 | 2026-12-25 |
+| **[dp600](https://github.com/nbajpai-code/dp600)** | ms fabric | Python | 0 | 2026-12-25 |
+| **[mf](https://github.com/nbajpai-code/mf)** | Mental Food — curated technical learning, research digests, and engineering notes | Python | 0 | 2026-12-25 |
+| **[at](https://github.com/nbajpai-code/at)** | Agentic AI tools, MCP patterns, and JavaScript agent workflow utilities | JavaScript | 0 | 2026-12-25 |
 <!-- RECENT_REPOS:END -->
 
 ---
@@ -143,7 +143,7 @@ const niraj = {
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-25 20:51 UTC*
+*Last auto-updated: 2026-12-25 21:15 UTC*
 <!-- LAST_UPDATED:END -->
 
 *If any of these projects help your work, a ⭐ or PR is always appreciated!*
