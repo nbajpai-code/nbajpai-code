@@ -78,15 +78,15 @@
 ### 🏆 Quest to `A+` Tracker
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `A-`** (`71.3%` score · Top `28.7%`) · Next milestone: **`A`** (`+3.7%` to go)
+**Current Rank: `A-`** (`72.0%` score · Top `28.0%`) · Next milestone: **`A`** (`+3.0%` to go)
 
-`[████████████████░░░░]` **81.4%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[████████████████░░░░]` **82.3%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `27` | `130` | `11.69% / 33.33%` | 🎯 Focus Area |
-| 🔀 Pull Requests | 25.0% | `178` | `200` | `22.88% / 25.00%` | 🟡 In Progress |
-| 💻 Commits (1yr) | 16.7% | `566` | `1,200` | `13.20% / 16.67%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `200` | `200` | `23.44% / 25.00%` | ✅ Maxed / On Target |
+| 💻 Commits (1yr) | 16.7% | `588` | `1,200` | `13.40% / 16.67%` | 🎯 Focus Area |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
 | 🐛 Issues | 8.3% | `70` | `100` | `7.14% / 8.33%` | 🟡 In Progress |
 | 👥 Followers | 8.3% | `287` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
@@ -99,11 +99,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
-| **[6g](https://github.com/nbajpai-code/6g)** | 6G Open RAN (O-RAN Alliance WG1-WG11 / 3GPP Rel-19/20 / AI-RAN) OSS Reference Stack — SMO, N... | Python | 0 | 2026-12-25 |
-| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 4 | 2026-12-25 |
-| **[dbdops](https://github.com/nbajpai-code/dbdops)** | Infrastructure-as-Code templates and automation patterns for Database DevOps workflows | HCL | 2 | 2026-12-25 |
-| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-25 |
-| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** | Curated guide & comparison matrix for Agentic AI, LLM, and Classical ML evaluation framework... | Python | 4 | 2026-12-25 |
+| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2026-12-25 |
+| **[network-lab-automation](https://github.com/nbajpai-code/network-lab-automation)** | Automated network monitoring, telemetry, and observability lab stack | Python | 1 | 2026-12-25 |
+| **[latest-it-cert-deals](https://github.com/nbajpai-code/latest-it-cert-deals)** | all about it certs | Python | 0 | 2026-12-25 |
+| **[redhat](https://github.com/nbajpai-code/redhat)** | redhat stuff | Python | 0 | 2026-12-25 |
+| **[biot](https://github.com/nbajpai-code/biot)** | bioTech | Python | 0 | 2026-12-25 |
 <!-- RECENT_REPOS:END -->
 
 ---
@@ -148,7 +148,7 @@ const niraj = {
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-25 21:49 UTC*
+*Last auto-updated: 2026-12-25 22:32 UTC*
 <!-- LAST_UPDATED:END -->
 
 *If any of these projects help your work, a ⭐ or PR is always appreciated!*
