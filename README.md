@@ -78,17 +78,17 @@
 ### 🏆 Quest to `A+` Tracker
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `A-`** (`72.0%` score · Top `28.0%`) · Next milestone: **`A`** (`+3.0%` to go)
+**Current Rank: `A-`** (`73.0%` score · Top `27.0%`) · Next milestone: **`A`** (`+2.0%` to go)
 
-`[████████████████░░░░]` **82.3%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[█████████████████░░░]` **83.4%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `27` | `130` | `11.69% / 33.33%` | 🎯 Focus Area |
-| 🔀 Pull Requests | 25.0% | `200` | `200` | `23.44% / 25.00%` | ✅ Maxed / On Target |
-| 💻 Commits (1yr) | 16.7% | `588` | `1,200` | `13.40% / 16.67%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `210` | `200` | `23.64% / 25.00%` | ✅ Maxed / On Target |
+| 💻 Commits (1yr) | 16.7% | `598` | `1,200` | `13.49% / 16.67%` | 🎯 Focus Area |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
-| 🐛 Issues | 8.3% | `70` | `100` | `7.14% / 8.33%` | 🟡 In Progress |
+| 🐛 Issues | 8.3% | `100` | `100` | `7.81% / 8.33%` | ✅ Maxed / On Target |
 | 👥 Followers | 8.3% | `287` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
 <!-- QUEST_TO_A_PLUS:END -->
 
@@ -99,11 +99,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
-| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2026-12-25 |
-| **[network-lab-automation](https://github.com/nbajpai-code/network-lab-automation)** | Automated network monitoring, telemetry, and observability lab stack | Python | 1 | 2026-12-25 |
-| **[latest-it-cert-deals](https://github.com/nbajpai-code/latest-it-cert-deals)** | all about it certs | Python | 0 | 2026-12-25 |
-| **[redhat](https://github.com/nbajpai-code/redhat)** | redhat stuff | Python | 0 | 2026-12-25 |
-| **[biot](https://github.com/nbajpai-code/biot)** | bioTech | Python | 0 | 2026-12-25 |
+| **[aid](https://github.com/nbajpai-code/aid)** | AI developer tooling, SDK experiments, and agent application starters in Python | Python | 0 | 2026-12-25 |
+| **[sd](https://github.com/nbajpai-code/sd)** | Distributed system design patterns, scalability architectures, and interactive diagrams | JavaScript | 0 | 2026-12-25 |
+| **[q](https://github.com/nbajpai-code/q)** | Quantum computing experiments, algorithms, and Python research notebooks | Python | 1 | 2026-12-25 |
+| **[aig](https://github.com/nbajpai-code/aig)** | AI Governance frameworks, regulatory compliance checklists, and enterprise risk management r... | Python | 1 | 2026-12-25 |
+| **[NvidiaDC](https://github.com/nbajpai-code/NvidiaDC)** | NVIDIA Data Center AI infrastructure, GPU networking, and architecture reference notes | Python | 1 | 2026-12-25 |
 <!-- RECENT_REPOS:END -->
 
 ---
@@ -148,7 +148,7 @@ const niraj = {
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-25 22:32 UTC*
+*Last auto-updated: 2026-12-25 22:52 UTC*
 <!-- LAST_UPDATED:END -->
 
 *If any of these projects help your work, a ⭐ or PR is always appreciated!*
