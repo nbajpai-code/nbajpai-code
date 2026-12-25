@@ -57,15 +57,15 @@
 ### 🏆 Quest to `A+` Tracker
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `A-`** (`66.0%` score · Top `34.0%`) · Next milestone: **`A`** (`+9.0%` to go)
+**Current Rank: `A-`** (`66.5%` score · Top `33.5%`) · Next milestone: **`A`** (`+8.5%` to go)
 
-`[███████████████░░░░░]` **75.4%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[███████████████░░░░░]` **76.0%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `27` | `130` | `11.69% / 33.33%` | 🎯 Focus Area |
-| 🔀 Pull Requests | 25.0% | `97` | `200` | `18.48% / 25.00%` | 🎯 Focus Area |
-| 💻 Commits (1yr) | 16.7% | `485` | `1,200` | `12.32% / 16.67%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `102` | `200` | `18.92% / 25.00%` | 🟡 In Progress |
+| 💻 Commits (1yr) | 16.7% | `490` | `1,200` | `12.38% / 16.67%` | 🎯 Focus Area |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
 | 🐛 Issues | 8.3% | `70` | `100` | `7.14% / 8.33%` | 🟡 In Progress |
 | 👥 Followers | 8.3% | `287` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
@@ -78,10 +78,10 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
+| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-25 |
 | **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** | Curated guide & comparison matrix for Agentic AI, LLM, and Classical ML evaluation framework... | Python | 4 | 2026-12-25 |
 | **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 4 | 2026-12-25 |
 | **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2026-12-25 |
-| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-25 |
 | **[6g](https://github.com/nbajpai-code/6g)** | 6G Open RAN (O-RAN Alliance WG1-WG11 / 3GPP Rel-19/20 / AI-RAN) OSS Reference Stack — SMO, N... | Python | 0 | 2026-12-24 |
 <!-- RECENT_REPOS:END -->
 
@@ -127,7 +127,7 @@ const niraj = {
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Profile+Updated&style=flat-square&color=7aa2f7)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-25 17:20 UTC*
+*Last auto-updated: 2026-12-25 18:04 UTC*
 <!-- LAST_UPDATED:END -->
 
 *If any of these projects help your work, a ⭐ or PR is always appreciated!*
