@@ -66,7 +66,10 @@
 
 </div>
 
-### 🏆 Quest to `A+` Tracker
+<details>
+<summary><strong>🏆 Quest to <code>A+</code> Tracker</strong></summary>
+
+<br />
 
 <!-- QUEST_TO_A_PLUS:START -->
 **Current Rank: `A-`** (`73.7%` score · Top `26.3%`) · Next milestone: **`A`** (`+1.3%` to go)
@@ -82,6 +85,8 @@
 | 🐛 Issues | 8.3% | `100` | `100` | `7.81% / 8.33%` | ✅ Maxed / On Target |
 | 👥 Followers | 8.3% | `287` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
 <!-- QUEST_TO_A_PLUS:END -->
+
+</details>
 
 ---
 
