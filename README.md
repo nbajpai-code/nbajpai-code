@@ -99,28 +99,15 @@
 
 ---
 
-## 🎯 Focus Areas
+## 🎯 Focus & Engineering Themes
 
-```javascript
-const niraj = {
-    coreFocus: [
-        "Agentic AI Architectures (LangGraph, Multi-Agent Systems)",
-        "AI Security & Agentic SOC Automation",
-        "LLM Evaluation & Enterprise AI Governance",
-        "MLOps, Observability & Cloud Infrastructure",
-        "Networking, Telemetry & Systems Automation"
-    ],
-    currentlyBuilding: [
-        "agenticSOC — Autonomous Triage, Investigation & Response Workflows",
-        "evalFrameworks — Production Evaluation Playbooks for Agentic & Classical ML",
-        "Automated arXiv Paper & Security Intelligence Pipelines"
-    ],
-    openTo: [
-        "Open-source collaborations on AI Security & LLM Evals",
-        "Pull request reviews & architecture discussions"
-    ]
-};
-```
+| Domain | Focus Areas |
+| :--- | :--- |
+| **Agentic Security & Governance** | Glass-box Agentic SOC workflows ([`agenticSOC`](https://github.com/nbajpai-code/agenticSOC)), OWASP LLM/ASI guardrails, policy-as-code, and enterprise AI governance (EU AI Act, NIST AI RMF, ISO 42001) |
+| **LLM Evaluation & Benchmarking** | Zero-API-key CI evaluation harnesses ([`evalFrameworks`](https://github.com/nbajpai-code/evalFrameworks)), citation grounding, statistical drift gates, and terminal model benchmarking ([`tb`](https://github.com/nbajpai-code/tb)) |
+| **AI Infrastructure, 6G & NetOps** | GPU & InfiniBand infrastructure ([`NvidiaDC`](https://github.com/nbajpai-code/NvidiaDC)), 6G Open RAN / AI-RAN stacks ([`6g`](https://github.com/nbajpai-code/6g)), database DevOps ([`dbdops`](https://github.com/nbajpai-code/dbdops)), and network telemetry automation ([`network-lab-automation`](https://github.com/nbajpai-code/network-lab-automation)) |
+
+> **Open to:** Architecture discussions, PR reviews, and open-source collaboration across **Agentic Security**, **LLM Evaluation**, and **AI/Network Infrastructure**.
 
 ---
 
