@@ -4,10 +4,10 @@
 
 <br />
 
-[![Profile Views](https://komarev.com/ghpvc/?username=nbajpai-code&color=C41230&style=flat-square&label=Views)](https://github.com/nbajpai-code)
-[![GitHub Followers](https://img.shields.io/github/followers/nbajpai-code?label=Followers&style=flat-square&color=24292F&labelColor=C41230)](https://github.com/nbajpai-code?tab=followers)
-[![GitHub Stars](https://img.shields.io/github/stars/nbajpai-code?label=Stars&style=flat-square&color=24292F&labelColor=C41230)](https://github.com/nbajpai-code?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nirajbajpai-24292F?style=flat-square&labelColor=C41230)](https://www.linkedin.com/in/nirajbajpai)
+[![Profile Views](https://komarev.com/ghpvc/?username=nbajpai-code&color=3B6E8C&style=flat-square&label=Views)](https://github.com/nbajpai-code)
+[![GitHub Followers](https://img.shields.io/github/followers/nbajpai-code?label=Followers&style=flat-square&color=24292F&labelColor=3B6E8C)](https://github.com/nbajpai-code?tab=followers)
+[![GitHub Stars](https://img.shields.io/github/stars/nbajpai-code?label=Stars&style=flat-square&color=24292F&labelColor=3B6E8C)](https://github.com/nbajpai-code?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nirajbajpai-24292F?style=flat-square&labelColor=3B6E8C)](https://www.linkedin.com/in/nirajbajpai)
 
 </div>
 
@@ -17,13 +17,13 @@
 
 | Project | Domain | Summary |
 | :--- | :--- | :--- |
-| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/agenticSOC?style=flat-square&label=&color=C41230)](https://github.com/nbajpai-code/agenticSOC/releases) | Agentic Security | MIT-licensed Glass-Box Agentic SOC (`v3.5`): OCSF correlation, Policy-as-Code + OWASP ASI01 guard, MCP bus, Attack Graph, Blast-Radius Containment, IOC Decay Scoring & Merkle custody. |
-| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/evalFrameworks?style=flat-square&label=&color=C41230)](https://github.com/nbajpai-code/evalFrameworks/releases) | LLM Evaluation | Zero-API-key offline CI eval harness (`v1.5`): RAG Triad, Citation Grounding, Multi-Turn Memory, Tool-Use Grader, Z-Test Drift Detector & JUnit/SARIF reporters. |
-| **[6g](https://github.com/nbajpai-code/6g)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/6g?style=flat-square&label=&color=C41230)](https://github.com/nbajpai-code/6g/releases) | 6G Open RAN | O-RAN Alliance WG1–WG11 & 3GPP Rel-19/20 OSS stack (`v1.4`): SMO, Near-RT/Non-RT RIC, E2AP v3.0 codec, Sub-THz Link Budget, AI-RAN Energy Saver & ISAC Radar Analyzer. |
-| **[tb](https://github.com/nbajpai-code/tb)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/tb?style=flat-square&label=&color=C41230)](https://github.com/nbajpai-code/tb/releases) | LLM Benchmarking | Terminal-based LLM evaluation suite (`v1.4`): 22 tasks across 8 categories, Elo Leaderboard, Unbiased `pass@k` Pareto Frontier, Contamination Detector & Latency/Cost Profiler. |
-| **[dbdops](https://github.com/nbajpai-code/dbdops)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/dbdops?style=flat-square&label=&color=C41230)](https://github.com/nbajpai-code/dbdops/releases) | Database DevOps | Database DevOps IaC templates & CI gates (`v1.3`): Terraform, Ansible, Flyway, Liquibase, dbt, ESR Index Advisor, DR RPO/RTO Auditor, PgBouncer Sizer & DDL Lock Estimator. |
-| **[network-lab-automation](https://github.com/nbajpai-code/network-lab-automation)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/network-lab-automation?style=flat-square&label=&color=C41230)](https://github.com/nbajpai-code/network-lab-automation/releases) | NetOps · Telemetry | Automated network monitoring & observability stack (`v1.2`): Grafana, Kibana, Logstash, n8n, Cisco syslog validator, Storm Root-Cause Correlator & Multi-Window SLO Burn-Rate Engine. |
-| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/my-starred-repos?style=flat-square&label=&color=C41230)](https://github.com/nbajpai-code/my-starred-repos/releases) | Research Index | 3,635+ categorized tech repositories (`v1.0`): offline catalog health analyzer, TF-IDF arXiv paper ranker, and automated daily arXiv & certification-deal pipelines. |
+| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/agenticSOC?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/agenticSOC/releases) | Agentic Security | MIT-licensed Glass-Box Agentic SOC (`v3.5`): OCSF correlation, Policy-as-Code + OWASP ASI01 guard, MCP bus, Attack Graph, Blast-Radius Containment, IOC Decay Scoring & Merkle custody. |
+| **[evalFrameworks](https://github.com/nbajpai-code/evalFrameworks)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/evalFrameworks?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/evalFrameworks/releases) | LLM Evaluation | Zero-API-key offline CI eval harness (`v1.5`): RAG Triad, Citation Grounding, Multi-Turn Memory, Tool-Use Grader, Z-Test Drift Detector & JUnit/SARIF reporters. |
+| **[6g](https://github.com/nbajpai-code/6g)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/6g?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/6g/releases) | 6G Open RAN | O-RAN Alliance WG1–WG11 & 3GPP Rel-19/20 OSS stack (`v1.4`): SMO, Near-RT/Non-RT RIC, E2AP v3.0 codec, Sub-THz Link Budget, AI-RAN Energy Saver & ISAC Radar Analyzer. |
+| **[tb](https://github.com/nbajpai-code/tb)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/tb?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/tb/releases) | LLM Benchmarking | Terminal-based LLM evaluation suite (`v1.4`): 22 tasks across 8 categories, Elo Leaderboard, Unbiased `pass@k` Pareto Frontier, Contamination Detector & Latency/Cost Profiler. |
+| **[dbdops](https://github.com/nbajpai-code/dbdops)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/dbdops?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/dbdops/releases) | Database DevOps | Database DevOps IaC templates & CI gates (`v1.3`): Terraform, Ansible, Flyway, Liquibase, dbt, ESR Index Advisor, DR RPO/RTO Auditor, PgBouncer Sizer & DDL Lock Estimator. |
+| **[network-lab-automation](https://github.com/nbajpai-code/network-lab-automation)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/network-lab-automation?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/network-lab-automation/releases) | NetOps · Telemetry | Automated network monitoring & observability stack (`v1.2`): Grafana, Kibana, Logstash, n8n, Cisco syslog validator, Storm Root-Cause Correlator & Multi-Window SLO Burn-Rate Engine. |
+| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/my-starred-repos?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/my-starred-repos/releases) | Research Index | 3,635+ categorized tech repositories (`v1.0`): offline catalog health analyzer, TF-IDF arXiv paper ranker, and automated daily arXiv & certification-deal pipelines. |
 
 <details>
 <summary><strong>Featured Repository Cards (6)</strong></summary>
@@ -33,14 +33,14 @@
 <!-- FEATURED_CARDS:START -->
 <div align="center">
 
-[![agenticSOC](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=agenticSOC&title_color=C41230&icon_color=C41230&text_color=6E7681&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/agenticSOC)
-[![evalFrameworks](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=evalFrameworks&title_color=C41230&icon_color=C41230&text_color=6E7681&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/evalFrameworks)
+[![agenticSOC](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=agenticSOC&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/agenticSOC)
+[![evalFrameworks](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=evalFrameworks&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/evalFrameworks)
 
-[![my-starred-repos](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=my-starred-repos&title_color=C41230&icon_color=C41230&text_color=6E7681&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/my-starred-repos)
-[![tb](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=tb&title_color=C41230&icon_color=C41230&text_color=6E7681&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/tb)
+[![my-starred-repos](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=my-starred-repos&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/my-starred-repos)
+[![tb](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=tb&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/tb)
 
-[![network-lab-automation](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=network-lab-automation&title_color=C41230&icon_color=C41230&text_color=6E7681&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/network-lab-automation)
-[![dbdops](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=dbdops&title_color=C41230&icon_color=C41230&text_color=6E7681&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/dbdops)
+[![network-lab-automation](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=network-lab-automation&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/network-lab-automation)
+[![dbdops](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=dbdops&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/dbdops)
 
 </div>
 <!-- FEATURED_CARDS:END -->
@@ -81,8 +81,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nbajpai-code&show_icons=true&show=reviews&title_color=C41230&icon_color=C41230&text_color=6E7681&bg_color=00000000&border_color=30363D&cache_seconds=1800" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nbajpai-code&layout=compact&title_color=C41230&text_color=6E7681&bg_color=00000000&border_color=30363D" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nbajpai-code&show_icons=true&show=reviews&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D&cache_seconds=1800" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nbajpai-code&layout=compact&title_color=E3B341&text_color=8B949E&bg_color=00000000&border_color=30363D" alt="Top Languages" />
 
 </div>
 
@@ -95,7 +95,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=nbajpai-code&background=00000000&border=30363D&stroke=30363D&ring=C41230&fire=C41230&currStreakNum=C41230&sideNums=6E7681&currStreakLabel=C41230&sideLabels=6E7681&dates=6E7681&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=nbajpai-code&background=00000000&border=30363D&stroke=30363D&ring=E3B341&fire=2E7D5B&currStreakNum=E3B341&sideNums=8B949E&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 
 </div>
 
@@ -148,7 +148,7 @@
 
 <br />
 
-![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Updated&style=flat-square&color=24292F&labelColor=C41230)
+![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Updated&style=flat-square&color=24292F&labelColor=3B6E8C)
 
 <!-- LAST_UPDATED:START -->
 *Last auto-updated: 2026-12-25 23:35 UTC*
