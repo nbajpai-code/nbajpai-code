@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img alt="Niraj Bajpai — AI Systems, Agentic Security, LLM Evaluation, Network Infrastructure" src="assets/header-light.svg" width="100%" />
-</picture>
+<img alt="Niraj Bajpai — AI Systems, Agentic Security, LLM Evaluation, Network Infrastructure" src="assets/header-cmu.svg" width="100%" />
 
 <br />
 
