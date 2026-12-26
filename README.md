@@ -72,7 +72,12 @@
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 Activity & Metrics
+
+<details>
+<summary><strong>📈 GitHub Stats & Top Languages</strong></summary>
+
+<br />
 
 <div align="center">
 
@@ -80,6 +85,8 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nbajpai-code&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 </div>
+
+</details>
 
 <details>
 <summary><strong>🔥 Contribution Streak</strong></summary>
