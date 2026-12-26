@@ -280,7 +280,8 @@ def build_featured_cards(repos_by_name: dict[str, dict]) -> str:
 
     cards = [
         f"[![{name}](https://github-readme-stats.vercel.app/api/pin/"
-        f"?username={USERNAME}&repo={name}&theme=tokyonight&hide_border=true)]"
+        f"?username={USERNAME}&repo={name}&title_color=C41230&icon_color=C41230"
+        f"&text_color=6E7681&bg_color=00000000&border_color=30363D)]"
         f"(https://github.com/{USERNAME}/{name})"
         for name in selected
     ]
