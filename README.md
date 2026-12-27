@@ -109,8 +109,8 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
+| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-27 |
 | **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2026-12-26 |
-| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-26 |
 | **[aid](https://github.com/nbajpai-code/aid)** | AI developer tooling, SDK experiments, and agent application starters in Python | Python | 0 | 2026-12-25 |
 | **[sd](https://github.com/nbajpai-code/sd)** | Distributed system design patterns, scalability architectures, and interactive diagrams | JavaScript | 0 | 2026-12-25 |
 | **[q](https://github.com/nbajpai-code/q)** | Quantum computing experiments, algorithms, and Python research notebooks | Python | 1 | 2026-12-25 |
@@ -151,7 +151,7 @@
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Updated&style=flat-square&color=24292F&labelColor=3B6E8C)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-26 21:48 UTC*
+*Last auto-updated: 2026-12-27 05:42 UTC*
 <!-- LAST_UPDATED:END -->
 
 </div>
