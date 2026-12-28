@@ -108,11 +108,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
+| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-28 |
+| **[aws-emulator-studio](https://github.com/nbajpai-code/aws-emulator-studio)** | Local AWS Emulator (459 services, Rust) with built-in Web Console, Chaos Engineering / Fault... | Rust | 1 | 2026-12-28 |
 | **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2026-12-27 |
-| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-27 |
 | **[aid](https://github.com/nbajpai-code/aid)** | AI developer tooling, SDK experiments, and agent application starters in Python | Python | 1 | 2026-12-25 |
 | **[sd](https://github.com/nbajpai-code/sd)** | Distributed system design patterns, scalability architectures, and interactive diagrams | JavaScript | 1 | 2026-12-25 |
-| **[q](https://github.com/nbajpai-code/q)** | Quantum computing experiments, algorithms, and Python research notebooks | Python | 2 | 2026-12-25 |
 <!-- RECENT_REPOS:END -->
 
 </details>
@@ -123,15 +123,15 @@
 <br />
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `A`** (`78.7%` score · Top `21.3%`) · Next milestone: **`A+`** (`+8.8%` to go)
+**Current Rank: `A`** (`79.0%` score · Top `21.0%`) · Next milestone: **`A+`** (`+8.5%` to go)
 
-`[██████████████████░░]` **89.9%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[██████████████████░░]` **90.3%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| ⭐ Stars | 33.3% | `49` | `130` | `16.50% / 33.33%` | 🎯 Focus Area |
-| 🔀 Pull Requests | 25.0% | `239` | `200` | `24.09% / 25.00%` | ✅ Maxed / On Target |
-| 💻 Commits (1yr) | 16.7% | `651` | `1,200` | `13.93% / 16.67%` | 🟡 In Progress |
+| ⭐ Stars | 33.3% | `51` | `130` | `16.83% / 33.33%` | 🎯 Focus Area |
+| 🔀 Pull Requests | 25.0% | `242` | `200` | `24.13% / 25.00%` | ✅ Maxed / On Target |
+| 💻 Commits (1yr) | 16.7% | `650` | `1,200` | `13.92% / 16.67%` | 🟡 In Progress |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
 | 🐛 Issues | 8.3% | `100` | `100` | `7.81% / 8.33%` | ✅ Maxed / On Target |
 | 👥 Followers | 8.3% | `285` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
@@ -150,7 +150,7 @@
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Updated&style=flat-square&color=24292F&labelColor=3B6E8C)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-27 22:14 UTC*
+*Last auto-updated: 2026-12-28 06:27 UTC*
 <!-- LAST_UPDATED:END -->
 
 </div>
