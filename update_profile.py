@@ -23,7 +23,7 @@ USERNAME = "nbajpai-code"
 FEATURED_REPOS = [
     "agenticSOC",
     "evalFrameworks",
-    "my-starred-repos",
+    "aws-emulator-studio",
     "tb",
     "network-lab-automation",
     "dbdops",

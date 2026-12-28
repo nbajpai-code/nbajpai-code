@@ -23,7 +23,7 @@
 | **[tb](https://github.com/nbajpai-code/tb)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/tb?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/tb/releases) | LLM Benchmarking | Terminal-based LLM evaluation suite (`v1.4`): 22 tasks across 8 categories, Elo Leaderboard, Unbiased `pass@k` Pareto Frontier, Contamination Detector & Latency/Cost Profiler. |
 | **[dbdops](https://github.com/nbajpai-code/dbdops)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/dbdops?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/dbdops/releases) | Database DevOps | Database DevOps IaC templates & CI gates (`v1.3`): Terraform, Ansible, Flyway, Liquibase, dbt, ESR Index Advisor, DR RPO/RTO Auditor, PgBouncer Sizer & DDL Lock Estimator. |
 | **[network-lab-automation](https://github.com/nbajpai-code/network-lab-automation)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/network-lab-automation?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/network-lab-automation/releases) | NetOps · Telemetry | Automated network monitoring & observability stack (`v1.2`): Grafana, Kibana, Logstash, n8n, Cisco syslog validator, Storm Root-Cause Correlator & Multi-Window SLO Burn-Rate Engine. |
-| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/my-starred-repos?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/my-starred-repos/releases) | Research Index | 3,635+ categorized tech repositories (`v1.0`): offline catalog health analyzer, TF-IDF arXiv paper ranker, and automated daily arXiv & certification-deal pipelines. |
+| **[aws-emulator-studio](https://github.com/nbajpai-code/aws-emulator-studio)** [![Release](https://img.shields.io/github/v/release/nbajpai-code/aws-emulator-studio?style=flat-square&label=&color=2E7D5B)](https://github.com/nbajpai-code/aws-emulator-studio/releases) | Cloud · Chaos Eng | Local Rust AWS emulator (`v1.1.0`, 459 services): built-in Web Console, Chaos Studio & protocol-aware fault injection, live Traffic Inspector, Instant State Reset & native macOS build. |
 
 <details>
 <summary><strong>Featured Repository Cards (6)</strong></summary>
@@ -36,7 +36,7 @@
 [![agenticSOC](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=agenticSOC&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/agenticSOC)
 [![evalFrameworks](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=evalFrameworks&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/evalFrameworks)
 
-[![my-starred-repos](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=my-starred-repos&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/my-starred-repos)
+[![aws-emulator-studio](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=aws-emulator-studio&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/aws-emulator-studio)
 [![tb](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=tb&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/tb)
 
 [![network-lab-automation](https://github-readme-stats.vercel.app/api/pin/?username=nbajpai-code&repo=network-lab-automation&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D)](https://github.com/nbajpai-code/network-lab-automation)
@@ -48,13 +48,13 @@
 </details>
 
 <details>
-<summary><strong>Additional Released Toolkits &amp; Reference Repositories (20)</strong></summary>
+<summary><strong>Additional Released Toolkits &amp; Reference Repositories (21)</strong></summary>
 
 <br />
 
 - **AI Infrastructure &amp; Engineering:** [NvidiaDC](https://github.com/nbajpai-code/NvidiaDC) (`v1.1` AI Factory &amp; liquid-cooling sizer) · [nvidia](https://github.com/nbajpai-code/nvidia) (`v1.0` InfiniBand NDR/XDR &amp; GPU VRAM toolkit) · [aig](https://github.com/nbajpai-code/aig) (`v1.1` EU AI Act, NIST AI RMF &amp; ISO 42001) · [aid](https://github.com/nbajpai-code/aid) (`v1.1` LLM router, prompt-cache FinOps &amp; schema guard) · [at](https://github.com/nbajpai-code/at) (`v1.0` MCP manifest &amp; workflow DAG guard) · [deepMind](https://github.com/nbajpai-code/deepMind) (`v1.0` MCTS, Chinchilla &amp; AlphaFold toolkit)
 - **Distributed Systems, Data &amp; Streaming:** [sd](https://github.com/nbajpai-code/sd) (`v1.1` system design, cache &amp; saga simulators) · [kafka](https://github.com/nbajpai-code/kafka) (`v1.0` Avro evolution &amp; KRaft stream simulator) · [dp600](https://github.com/nbajpai-code/dp600) (`v1.0` Microsoft Fabric CU &amp; lakehouse auditor) · [apit](https://github.com/nbajpai-code/apit) (`v1.0` OpenAPI OWASP API Top 10 linter) · [taci](https://github.com/nbajpai-code/taci) (`v1.0` SRE runbook &amp; escalation SLA engine) · [redhat](https://github.com/nbajpai-code/redhat) (`v1.0` RHCSA/RHCE planner &amp; CIS auditor)
-- **Frontier Tech, Operations &amp; Learning:** [q](https://github.com/nbajpai-code/q) (`v1.1` N-qubit simulator, noise channels &amp; surface-code estimator) · [pai](https://github.com/nbajpai-code/pai) (`v1.0` Physical AI kinematics &amp; ISO/TS 15066 safety) · [6gm](https://github.com/nbajpai-code/6gm) (`v1.0` 6G telecom TCO &amp; slice ROI) · [biot](https://github.com/nbajpai-code/biot) (`v1.0` CRISPR sgRNA &amp; ADMET toolkit) · [rpa](https://github.com/nbajpai-code/rpa) (`v1.0` RPA/IDP ROI &amp; bot queue auditor) · [tpm](https://github.com/nbajpai-code/tpm) (`v1.0` PERT/CPM &amp; RAID launch governance) · [mf](https://github.com/nbajpai-code/mf) (`v1.0` SM-2 spaced repetition &amp; digest indexer) · [latest-it-cert-deals](https://github.com/nbajpai-code/latest-it-cert-deals) (`v1.0` cert deal ROI &amp; budget optimizer)
+- **Frontier Tech, Operations &amp; Learning:** [q](https://github.com/nbajpai-code/q) (`v1.1` N-qubit simulator, noise channels &amp; surface-code estimator) · [pai](https://github.com/nbajpai-code/pai) (`v1.0` Physical AI kinematics &amp; ISO/TS 15066 safety) · [6gm](https://github.com/nbajpai-code/6gm) (`v1.0` 6G telecom TCO &amp; slice ROI) · [biot](https://github.com/nbajpai-code/biot) (`v1.0` CRISPR sgRNA &amp; ADMET toolkit) · [rpa](https://github.com/nbajpai-code/rpa) (`v1.0` RPA/IDP ROI &amp; bot queue auditor) · [tpm](https://github.com/nbajpai-code/tpm) (`v1.0` PERT/CPM &amp; RAID launch governance) · [mf](https://github.com/nbajpai-code/mf) (`v1.0` SM-2 spaced repetition &amp; digest indexer) · [my-starred-repos](https://github.com/nbajpai-code/my-starred-repos) (`v1.0` 3,635+ repo index &amp; daily arXiv ranker) · [latest-it-cert-deals](https://github.com/nbajpai-code/latest-it-cert-deals) (`v1.0` cert deal ROI &amp; budget optimizer)
 
 </details>
 
@@ -66,7 +66,7 @@
 | :--- | :--- |
 | **Agentic Security &amp; Governance** | Glass-box Agentic SOC workflows ([`agenticSOC`](https://github.com/nbajpai-code/agenticSOC)), OWASP LLM/ASI guardrails, policy-as-code, and enterprise AI governance (EU AI Act, NIST AI RMF, ISO 42001) |
 | **LLM Evaluation &amp; Benchmarking** | Zero-API-key CI evaluation harnesses ([`evalFrameworks`](https://github.com/nbajpai-code/evalFrameworks)), citation grounding, statistical drift gates, and terminal model benchmarking ([`tb`](https://github.com/nbajpai-code/tb)) |
-| **AI Infrastructure, 6G &amp; NetOps** | GPU &amp; InfiniBand infrastructure ([`NvidiaDC`](https://github.com/nbajpai-code/NvidiaDC)), 6G Open RAN / AI-RAN stacks ([`6g`](https://github.com/nbajpai-code/6g)), database DevOps ([`dbdops`](https://github.com/nbajpai-code/dbdops)), and network telemetry automation ([`network-lab-automation`](https://github.com/nbajpai-code/network-lab-automation)) |
+| **AI Infrastructure, Cloud, 6G &amp; NetOps** | Local AWS emulation &amp; chaos engineering ([`aws-emulator-studio`](https://github.com/nbajpai-code/aws-emulator-studio)), GPU &amp; InfiniBand infrastructure ([`NvidiaDC`](https://github.com/nbajpai-code/NvidiaDC)), 6G Open RAN / AI-RAN stacks ([`6g`](https://github.com/nbajpai-code/6g)), database DevOps ([`dbdops`](https://github.com/nbajpai-code/dbdops)), and network telemetry automation ([`network-lab-automation`](https://github.com/nbajpai-code/network-lab-automation)) |
 
 > **Collaboration:** Open to architecture discussions, pull request reviews, and open-source work across **Agentic Security**, **LLM Evaluation**, and **AI / Network Infrastructure**.
 
@@ -82,7 +82,7 @@
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=nbajpai-code&show_icons=true&show=reviews&title_color=E3B341&icon_color=58A6FF&text_color=8B949E&bg_color=00000000&border_color=30363D&cache_seconds=1800" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nbajpai-code&layout=compact&title_color=E3B341&text_color=8B949E&bg_color=00000000&border_color=30363D" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nbajpai-code&layout=compact&exclude_repo=aws-emulator-studio&title_color=E3B341&text_color=8B949E&bg_color=00000000&border_color=30363D" alt="Top Languages" />
 
 </div>
 
