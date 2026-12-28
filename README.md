@@ -108,11 +108,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
+| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2026-12-28 |
+| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 4 | 2026-12-28 |
+| **[mf](https://github.com/nbajpai-code/mf)** | Mental Food — curated technical learning, research digests, and engineering notes | Python | 1 | 2026-12-28 |
+| **[latest-it-cert-deals](https://github.com/nbajpai-code/latest-it-cert-deals)** | all about it certs | Python | 1 | 2026-12-28 |
 | **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-28 |
-| **[aws-emulator-studio](https://github.com/nbajpai-code/aws-emulator-studio)** | Local AWS Emulator (459 services, Rust) with built-in Web Console, Chaos Engineering / Fault... | Rust | 1 | 2026-12-28 |
-| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2026-12-27 |
-| **[aid](https://github.com/nbajpai-code/aid)** | AI developer tooling, SDK experiments, and agent application starters in Python | Python | 1 | 2026-12-25 |
-| **[sd](https://github.com/nbajpai-code/sd)** | Distributed system design patterns, scalability architectures, and interactive diagrams | JavaScript | 1 | 2026-12-25 |
 <!-- RECENT_REPOS:END -->
 
 </details>
@@ -123,18 +123,18 @@
 <br />
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `A`** (`79.0%` score · Top `21.0%`) · Next milestone: **`A+`** (`+8.5%` to go)
+**Current Rank: `A`** (`79.1%` score · Top `20.9%`) · Next milestone: **`A+`** (`+8.4%` to go)
 
-`[██████████████████░░]` **90.3%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[██████████████████░░]` **90.4%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `51` | `130` | `16.83% / 33.33%` | 🎯 Focus Area |
 | 🔀 Pull Requests | 25.0% | `242` | `200` | `24.13% / 25.00%` | ✅ Maxed / On Target |
-| 💻 Commits (1yr) | 16.7% | `650` | `1,200` | `13.92% / 16.67%` | 🟡 In Progress |
+| 💻 Commits (1yr) | 16.7% | `657` | `1,200` | `13.97% / 16.67%` | 🟡 In Progress |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
 | 🐛 Issues | 8.3% | `100` | `100` | `7.81% / 8.33%` | ✅ Maxed / On Target |
-| 👥 Followers | 8.3% | `285` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
+| 👥 Followers | 8.3% | `284` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
 <!-- QUEST_TO_A_PLUS:END -->
 
 </details>
@@ -150,7 +150,7 @@
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Updated&style=flat-square&color=24292F&labelColor=3B6E8C)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-28 06:27 UTC*
+*Last auto-updated: 2026-12-28 22:26 UTC*
 <!-- LAST_UPDATED:END -->
 
 </div>
