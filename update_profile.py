@@ -26,7 +26,7 @@ FEATURED_REPOS = [
     "aws-emulator-studio",
     "tb",
     "network-lab-automation",
-    "dbdops",
+    "6g",
 ]
 
 # Repos to exclude from the "Recently Active" public showcase table
