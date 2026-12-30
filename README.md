@@ -108,11 +108,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
+| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2026-12-30 |
+| **[latest-it-cert-deals](https://github.com/nbajpai-code/latest-it-cert-deals)** | all about it certs | Python | 2 | 2026-12-30 |
+| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 4 | 2026-12-30 |
 | **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-30 |
 | **[6g](https://github.com/nbajpai-code/6g)** | 6G Open RAN (O-RAN Alliance WG1-WG11 / 3GPP Rel-19/20 / AI-RAN) OSS Reference Stack — SMO, N... | Python | 1 | 2026-12-30 |
-| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 4 | 2026-12-30 |
-| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2026-12-29 |
-| **[latest-it-cert-deals](https://github.com/nbajpai-code/latest-it-cert-deals)** | all about it certs | Python | 1 | 2026-12-29 |
 <!-- RECENT_REPOS:END -->
 
 </details>
@@ -123,15 +123,15 @@
 <br />
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `A`** (`79.5%` score · Top `20.5%`) · Next milestone: **`A+`** (`+8.0%` to go)
+**Current Rank: `A`** (`79.6%` score · Top `20.4%`) · Next milestone: **`A+`** (`+7.9%` to go)
 
-`[██████████████████░░]` **90.8%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[██████████████████░░]` **91.0%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| ⭐ Stars | 33.3% | `53` | `130` | `17.15% / 33.33%` | 🎯 Focus Area |
+| ⭐ Stars | 33.3% | `54` | `130` | `17.31% / 33.33%` | 🎯 Focus Area |
 | 🔀 Pull Requests | 25.0% | `242` | `200` | `24.13% / 25.00%` | ✅ Maxed / On Target |
-| 💻 Commits (1yr) | 16.7% | `664` | `1,200` | `14.02% / 16.67%` | 🟡 In Progress |
+| 💻 Commits (1yr) | 16.7% | `665` | `1,200` | `14.03% / 16.67%` | 🟡 In Progress |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
 | 🐛 Issues | 8.3% | `100` | `100` | `7.81% / 8.33%` | ✅ Maxed / On Target |
 | 👥 Followers | 8.3% | `284` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
@@ -150,7 +150,7 @@
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Updated&style=flat-square&color=24292F&labelColor=3B6E8C)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-30 06:22 UTC*
+*Last auto-updated: 2026-12-30 19:29 UTC*
 <!-- LAST_UPDATED:END -->
 
 </div>
