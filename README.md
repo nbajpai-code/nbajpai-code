@@ -108,10 +108,10 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
+| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-31 |
 | **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2026-12-30 |
 | **[latest-it-cert-deals](https://github.com/nbajpai-code/latest-it-cert-deals)** | all about it certs | Python | 2 | 2026-12-30 |
 | **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 4 | 2026-12-30 |
-| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2026-12-30 |
 | **[6g](https://github.com/nbajpai-code/6g)** | 6G Open RAN (O-RAN Alliance WG1-WG11 / 3GPP Rel-19/20 / AI-RAN) OSS Reference Stack — SMO, N... | Python | 1 | 2026-12-30 |
 <!-- RECENT_REPOS:END -->
 
@@ -150,7 +150,7 @@
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Updated&style=flat-square&color=24292F&labelColor=3B6E8C)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-30 19:29 UTC*
+*Last auto-updated: 2026-12-31 06:18 UTC*
 <!-- LAST_UPDATED:END -->
 
 </div>
