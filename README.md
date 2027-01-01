@@ -108,11 +108,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
+| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2027-01-01 |
+| **[agenticSOC](https://github.com/nbajpai-code/agenticSOC)** | Multi-agent Agentic SOC reference architecture built with LangGraph & LangChain + automated... | Python | 4 | 2027-01-01 |
+| **[q](https://github.com/nbajpai-code/q)** | Quantum computing experiments, algorithms, and Python research notebooks | Python | 2 | 2027-01-01 |
 | **[6g](https://github.com/nbajpai-code/6g)** | 6G Open RAN (O-RAN Alliance WG1-WG11 / 3GPP Rel-19/20 / AI-RAN) OSS Reference Stack — SMO, N... | Python | 1 | 2026-12-31 |
 | **[6gm](https://github.com/nbajpai-code/6gm)** | 6G monetization, telecom economics, and next-gen wireless business analysis tools | JavaScript | 2 | 2026-12-31 |
-| **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2026-12-31 |
-| **[latest-it-cert-deals](https://github.com/nbajpai-code/latest-it-cert-deals)** | all about it certs | Python | 2 | 2026-12-31 |
-| **[pai](https://github.com/nbajpai-code/pai)** | Physical AI research, embodied intelligence, and robotics foundation model references | Python | 1 | 2026-12-31 |
 <!-- RECENT_REPOS:END -->
 
 </details>
@@ -131,10 +131,10 @@
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⭐ Stars | 33.3% | `54` | `130` | `17.31% / 33.33%` | 🎯 Focus Area |
 | 🔀 Pull Requests | 25.0% | `242` | `200` | `24.13% / 25.00%` | ✅ Maxed / On Target |
-| 💻 Commits (1yr) | 16.7% | `666` | `1,200` | `14.04% / 16.67%` | 🟡 In Progress |
+| 💻 Commits (1yr) | 16.7% | `667` | `1,200` | `14.04% / 16.67%` | 🟡 In Progress |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
 | 🐛 Issues | 8.3% | `100` | `100` | `7.81% / 8.33%` | ✅ Maxed / On Target |
-| 👥 Followers | 8.3% | `285` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
+| 👥 Followers | 8.3% | `282` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
 <!-- QUEST_TO_A_PLUS:END -->
 
 </details>
@@ -150,7 +150,7 @@
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Updated&style=flat-square&color=24292F&labelColor=3B6E8C)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2026-12-31 19:49 UTC*
+*Last auto-updated: 2027-01-01 06:51 UTC*
 <!-- LAST_UPDATED:END -->
 
 </div>
