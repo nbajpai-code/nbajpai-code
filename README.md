@@ -108,10 +108,10 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
-| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2027-01-02 |
+| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 3 | 2027-01-02 |
 | **[enterprise-it-connectivity-stack](https://github.com/nbajpai-code/enterprise-it-connectivity-stack)** | Zero-dependency Enterprise IT Connectivity Stack & L1-L7 Triage Suite (DNS, TCP, TLS/X.509,... | Python | 0 | 2027-01-01 |
 | **[wireless-frontier-tech](https://github.com/nbajpai-code/wireless-frontier-tech)** | Executive navigation hub & readiness portal for wireless frontier tech (2026-2035): AI-RAN,... | HTML | 0 | 2027-01-01 |
-| **[6g](https://github.com/nbajpai-code/6g)** | 6G Open RAN (O-RAN Alliance WG1-WG11 / 3GPP Rel-19/20 / AI-RAN) OSS Reference Stack — SMO, N... | Python | 1 | 2027-01-01 |
+| **[6g](https://github.com/nbajpai-code/6g)** | 6G Open RAN (O-RAN Alliance WG1-WG11 / 3GPP Rel-19/20 / AI-RAN) OSS Reference Stack — SMO, N... | Python | 2 | 2027-01-01 |
 | **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2027-01-01 |
 <!-- RECENT_REPOS:END -->
 
@@ -123,13 +123,13 @@
 <br />
 
 <!-- QUEST_TO_A_PLUS:START -->
-**Current Rank: `A`** (`79.7%` score · Top `20.3%`) · Next milestone: **`A+`** (`+7.8%` to go)
+**Current Rank: `A`** (`80.6%` score · Top `19.4%`) · Next milestone: **`A+`** (`+6.9%` to go)
 
-`[██████████████████░░]` **91.1%** toward **`A+`** (`87.5%` score / Top `12.5%`)
+`[██████████████████░░]` **92.1%** toward **`A+`** (`87.5%` score / Top `12.5%`)
 
 | Metric | Weight | Current | A+ Target | Score Contribution | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| ⭐ Stars | 33.3% | `54` | `130` | `17.31% / 33.33%` | 🎯 Focus Area |
+| ⭐ Stars | 33.3% | `60` | `130` | `18.18% / 33.33%` | 🎯 Focus Area |
 | 🔀 Pull Requests | 25.0% | `242` | `200` | `24.13% / 25.00%` | ✅ Maxed / On Target |
 | 💻 Commits (1yr) | 16.7% | `676` | `1,200` | `14.11% / 16.67%` | 🟡 In Progress |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
@@ -150,7 +150,7 @@
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Updated&style=flat-square&color=24292F&labelColor=3B6E8C)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2027-01-02 06:08 UTC*
+*Last auto-updated: 2027-01-02 13:41 UTC*
 <!-- LAST_UPDATED:END -->
 
 </div>
