@@ -108,11 +108,11 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :---: | :---: | :---: |
+| **[tb](https://github.com/nbajpai-code/tb)** | Terminal-based LLM benchmarking tasks and evaluation specifications across coding, reasoning... | Python | 2 | 2027-01-02 |
 | **[enterprise-it-connectivity-stack](https://github.com/nbajpai-code/enterprise-it-connectivity-stack)** | Zero-dependency Enterprise IT Connectivity Stack & L1-L7 Triage Suite (DNS, TCP, TLS/X.509,... | Python | 0 | 2027-01-01 |
 | **[wireless-frontier-tech](https://github.com/nbajpai-code/wireless-frontier-tech)** | Executive navigation hub & readiness portal for wireless frontier tech (2026-2035): AI-RAN,... | HTML | 0 | 2027-01-01 |
 | **[6g](https://github.com/nbajpai-code/6g)** | 6G Open RAN (O-RAN Alliance WG1-WG11 / 3GPP Rel-19/20 / AI-RAN) OSS Reference Stack — SMO, N... | Python | 1 | 2027-01-01 |
 | **[my-starred-repos](https://github.com/nbajpai-code/my-starred-repos)** | Curated index of 3,635+ tech repositories across AI/ML, Security, Cloud & Networking with au... | Shell | 4 | 2027-01-01 |
-| **[latest-it-cert-deals](https://github.com/nbajpai-code/latest-it-cert-deals)** | all about it certs | Python | 2 | 2027-01-01 |
 <!-- RECENT_REPOS:END -->
 
 </details>
@@ -134,7 +134,7 @@
 | 💻 Commits (1yr) | 16.7% | `676` | `1,200` | `14.11% / 16.67%` | 🟡 In Progress |
 | 👀 PR Reviews | 8.3% | `16` | `15` | `8.30% / 8.33%` | ✅ Maxed / On Target |
 | 🐛 Issues | 8.3% | `100` | `100` | `7.81% / 8.33%` | ✅ Maxed / On Target |
-| 👥 Followers | 8.3% | `282` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
+| 👥 Followers | 8.3% | `283` | `350` | `8.05% / 8.33%` | 🟡 In Progress |
 <!-- QUEST_TO_A_PLUS:END -->
 
 </details>
@@ -150,7 +150,7 @@
 ![Last Updated](https://img.shields.io/github/last-commit/nbajpai-code/nbajpai-code?label=Updated&style=flat-square&color=24292F&labelColor=3B6E8C)
 
 <!-- LAST_UPDATED:START -->
-*Last auto-updated: 2027-01-01 19:50 UTC*
+*Last auto-updated: 2027-01-02 06:08 UTC*
 <!-- LAST_UPDATED:END -->
 
 </div>
